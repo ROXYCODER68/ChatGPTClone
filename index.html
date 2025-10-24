@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatGPT Clone - HTML Layout</title>
+  <link rel="stylesheet" href="style.css" /> <!-- CSS File Link -->
+</head>
+
+<body>
+  <!-- App Container: Full Page Structure -->
+  <div class="app-container">
+    <!-- Sidebar - Chat History Section -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>Roxy Coder Chat App</h2>
+        <button id="newChatBtn">+ New Chat</button>
+      </div>
+      <ul class="chat-history" id="chatHistory">
+        <li class="active">Today's Chat</li>
+        <li class="">Previous Chat</li>
+      </ul>
+    </aside>
+    <!-- Main Chat Section -->
+    <main class="chat-section">
+      <header class="chat-header">
+        <h1>ChatGPT Clone</h1>
+      </header>
+      <!-- Chat Window - Message Area -->
+      <div class="chat-window" id="chatWindow">
+        <div class="message bot-message">
+          Hi! I'm your AI chat bot. Type something below to start.
+        </div>
+      </div>
+      <!-- Chat Input: Message typing box -->
+      <div class="chat-input-area">
+        <input type="text" id="userInput" placeholder="Type your message..." autocomplete="off" />
+        <button id="sendBtn">Send</button>
+      </div>
+    </main>
+  </div>
+</body>
+
+</html>
